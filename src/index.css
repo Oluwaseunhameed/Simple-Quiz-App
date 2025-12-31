@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+  font-family: Inter, sans-serif;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: #293264;
+}
+
+/* TOP RIGHT quarter circle */
+body::before {
+  content: "";
+  position: fixed;
+  top: -150px;
+  right: -150px;
+  width: 300px;
+  height: 300px;
+  background: #FFFAD1;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/* BOTTOM LEFT quarter circle */
+body::after {
+  content: "";
+  position: fixed;
+  bottom: -150px;
+  left: -150px;
+  width: 300px;
+  height: 300px;
+  background: #DEEBF8;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.app {
+  height: auto;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 750px;
+  padding: 40px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.center {
+  text-align: center;
+}
+
+h1 {
+  font-size: 4.375rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 1.2rem;
+  margin-top: .1rem;
+  margin-bottom: 2.4rem;
+}
+
+.primary {
+  display: block;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  background: #4D5B9E;
+  color: #F5F7FB;
+  border: none;
+  padding: 15px 45px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.question h3 {
+  font-size: 1.1rem;
+  color: #293264;
+}
+
+.options {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.option {
+  border: 1px solid #4d5b9e;
+  background: transparent;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.option.selected {
+  background: #D6DBF5;
+  border-color: transparent;
+}
+
+.option.correct {
+  background: #94d7a2;
+  border-color: transparent;
+}
+
+.option.wrong {
+  background: #f8bcbc;
+  border-color: transparent;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #dbdef0;
+  margin: 20px 0;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  color: #293264;
+  font-weight: bold;
+}
+
+.footer p {
+  margin: 0;
+}
+
